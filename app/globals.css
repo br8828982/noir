@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 10% 6%;
+    --foreground: 40 20% 90%;
+    --primary: 43 74% 49%;
+    --primary-foreground: 30 10% 6%;
+    --secondary: 30 5% 12%;
+    --secondary-foreground: 40 20% 90%;
+    --muted: 30 5% 15%;
+    --muted-foreground: 40 10% 55%;
+    --accent: 43 74% 49%;
+    --accent-foreground: 30 10% 6%;
+    --border: 30 5% 18%;
+    --card: 30 5% 10%;
+    --card-foreground: 40 20% 90%;
+    --input: 30 5% 18%;
+    --ring: 43 74% 49%;
+    --status-bar: 43 74% 49%;
+    --nav-bg: 30 10% 6%;
+  }
+
+  * {
+    @apply border-border;
+    border-radius: 0 !important;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .brand-logo {
+    @apply font-heading font-light tracking-brand uppercase;
+  }
+}
